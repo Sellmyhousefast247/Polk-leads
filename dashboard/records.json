@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-26T17:56:59.783306",
+  "fetched_at": "2026-12-27T18:21:52.527071",
   "county": "Polk",
   "source": "Polk County, FL -- Clerk Official Records + RealForeclose/RealTaxdeed Auctions + FL DOR Parcels",
   "date_range": {
-    "start": "2026-12-19",
-    "end": "2026-12-26"
+    "start": "2026-12-20",
+    "end": "2026-12-27"
   },
   "total": 113,
   "new_7d": 50,
